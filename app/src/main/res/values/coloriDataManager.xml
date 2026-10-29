@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Colori di Stato dell'Animazione dell'Inverter -->
+<resources>
+    <color name="inverter_stato_storico">#FF9800</color>
+    <color name="inverter_stato_live">#4CAF50</color>
+</resources>

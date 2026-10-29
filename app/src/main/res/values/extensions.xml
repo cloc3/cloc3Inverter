@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="max_diameter">150dp</dimen>
+    <dimen name="margine_canvas">20dp</dimen>
+    <dimen name="raggio_interno">63dp</dimen>
+    <dimen name="spessore_corona">12dp</dimen>
+    <dimen name="interlinea_etichetta">4dp</dimen>
+</resources>

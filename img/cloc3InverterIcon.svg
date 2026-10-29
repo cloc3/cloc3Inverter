@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 300" width="100%" height="100%">
+<defs>
+  <filter id="glow">
+    <feGaussianBlur stdDeviation="4" result="coloredBlur"/>
+    <feMerge>
+      <feMergeNode in="coloredBlur"/>
+      <feMergeNode in="SourceGraphic"/>
+    </feMerge>
+  </filter>
+</defs>
+
+  <!-- Sfondo Nero Principale -->
+  <rect width="300" height="300" rx="0" fill="#0c0c0c" />
+
+  <g transform="translate(150, 150)">
+    <!-- 1. Anello di base grigio scuro (sfondo della traccia) -->
+    <circle r="120" fill="none" stroke="#262626" stroke-width="8" />
+
+    <!-- 2. Indicatori circolari di riferimento (i pallini grigi sul perimetro) -->
+    <!-- Posizionati tramite rotazione rispetto al centro (0,0) -->
+    <circle cx="0" cy="-120" r="5" fill="#888888" transform="rotate(30)" />
+    <circle cx="0" cy="-120" r="5" fill="#888888" transform="rotate(75)" />
+    <circle cx="0" cy="-120" r="5" fill="#888888" transform="rotate(115)" />
+    <circle cx="0" cy="-120" r="5" fill="#888888" transform="rotate(150)" />
+    <circle cx="0" cy="-120" r="5" fill="#888888" transform="rotate(190)" />
+    <circle cx="0" cy="-120" r="5" fill="#888888" transform="rotate(230)" />
+    <circle cx="0" cy="-120" r="5" fill="#888888" transform="rotate(265)" />
+    
+    <!-- Linea tratteggiata di coda in basso a sinistra -->
+    <line x1="-85" y1="85" x2="-130" y2="130" stroke="#1b3a1e" stroke-width="3" stroke-dasharray="4 4" />
+
+    <!-- Indicatori Verdi e di coda (in basso a sinistra) -->
+    <circle cx="0" cy="-135" r="10" fill="#4caf50" transform="rotate(225)" />
+    <circle cx="0" cy="-90" r="10" fill="#4caf50" transform="rotate(225)" />
+    <circle cx="-130" cy="130" r="10" fill="#4caf50" />
+
+    <!-- Indicatori bianchi di inizio/fine traccia -->
+    <rect x="-124" y="-10" width="8" height="20" rx="4" fill="#ffffff" />
+
+    <!-- 3. Arco di progresso Verde (in alto a destra) -->
+    <!-- Disegnato usando il dash-array sulla circonferenza (2 * pi * 120 = ~754) -->
+    <circle r="120" fill="none" stroke="#4caf50" stroke-width="8" 
+            stroke-dasharray="210 754" stroke-dashoffset="-15"
+            stroke-linecap="round" transform="rotate(-90)" />
+
+    <!-- Indicatore luminoso bianco sull'arco verde -->
+    <g transform="rotate(18)">
+      <!--circle cx="0" cy="-120" r="8" fill="#ffffff" filter="drop-shadow(0px 0px 4px rgba(255,255,255,0.8))" /-->
+			<circle cx="0" cy="-120" r="8" fill="#ffffff" filter="url(#glow)" />
+    </g>
+
+    <!-- 4. Elementi Centrali (Icone ed Emoji) -->
+    <!-- Se l'ambiente supporta le emoji vettoriali, mostrerà la casa e l'aquila grafiche -->
+    <text x="-25" y="-25" font-size="36" text-anchor="middle" dominant-baseline="central">🏠</text>
+    <text x="30" y="-25" font-size="36" text-anchor="middle" dominant-baseline="central">🦅</text>
+		<image x="-20" y="-29" width="36" height="36" href="https://raw.githubusercontent.com/googlefonts/noto-emoji/main/svg/emoji_u1f3e0.svg" />
+		<image x="12" y="-49" width="36" height="36" href="https://raw.githubusercontent.com/googlefonts/noto-emoji/main/svg/emoji_u1f985.svg" />
+
+    <!-- 5. Testo Principale dei Watt -->
+    <text x="5" y="35" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="34" font-weight="bold" fill="#ffffff" text-anchor="middle">1134 W</text>
+  </g>
+</svg>

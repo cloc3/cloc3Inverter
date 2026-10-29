@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- sqrt(2) / 2 precalcolato con alta precisione -->
+    <string name="mezzo_root_2">0.70710678</string>
+</resources>

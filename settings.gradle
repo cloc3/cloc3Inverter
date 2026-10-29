@@ -1,0 +1,20 @@
+pluginManagement {
+    repositories {
+        // AGGIUNGI QUESTI DUE CANALI:
+        google()
+        mavenCentral()
+        gradlePluginPortal()
+    }
+}
+
+dependencyResolutionManagement {
+    repositoriesMode.set(RepositoriesMode.FAIL_ON_PROJECT_REPOS)
+    repositories {
+        // Assicurati che siano presenti anche qui per le dipendenze normali
+        google()
+        mavenCentral()
+    }
+}
+
+rootProject.name = "cloc3Inverter"
+include(":app")

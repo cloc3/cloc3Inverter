@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Colore hardcoded della pista radiale dell'Hub -->
+    <color name="hub_pista_radiale">#12FFFFFF</color>
+    <!-- Colore di fallback iniziale per le palline dei canali -->
+    <color name="hub_pallina_fallback">#FFFFFF</color>
+</resources>

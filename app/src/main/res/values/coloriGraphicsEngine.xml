@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Riferimenti Colore Utilizzati dal Motore Grafico -->
+<resources>
+    <color name="white">#FFFFFFFF</color>
+    <color name="inverter_anello_sfondo">#22FFFFFF</color>
+    <color name="inverter_rete_immissione">#2196F3</color>
+    <color name="inverter_allerta_prelievo">#FF5555</color>
+    <color name="inverter_produzione_solare">#fde910</color>
+    <color name="inverter_allerta_solare">#FAFAAE</color>
+    <color name="inverter_consumo_virtuoso">#4CAF50</color>
+    <color name="inverter_rete_prelievo">#9C27B0</color>
+    <!--color name="inverter_carica_batteria">#81C784</color-->
+    <color name="inverter_carica_batteria">#3F51B5</color>
+</resources>
+    <!--color name="inverter_produzione_solare">#ffff00</color-->
